@@ -6,8 +6,7 @@ Supervisor/Client: Brad Peterson
 Spring 2020 Team: Jason Hawkins, Joseph Hwang, Robert Pickard
 
 
-Client Application
-
+Client Application:
 * Environment: .NET
 * Language: C#
 * Technology: 
@@ -15,7 +14,6 @@ Client Application
 * Entity Framework
 
 NuGet Packages:
-
 * Identity.EntityFrameworkCore v1.2.7
 * Microsoft.AspNetCore.Identity.UI v3.1.3
 * Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation v3.1.3
@@ -26,6 +24,6 @@ NuGet Packages:
 * Microsoft.VisualStudio.Web.CodeGeneration.Design v3.1.2
 
 Requires:
-* * FERPA Certified Server
+* FERPA Certified Server
 
 
