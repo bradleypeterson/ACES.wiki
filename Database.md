@@ -4,7 +4,10 @@ We used Weber State’s Titan SQL Server. Future groups will most likely have to
 ## Database Connection
 The database connection we used in spring semester was Weber State’s Titan SQL Server. Connection info for this server will most likely be changed in future semesters. We discussed using several types of databases, including a local MySQL database, a SQLite database, but we ended up using the Titan SQL Server because it was already set up, and it allowed all group members to access the same data.
 
-## Alter Database Instructions
+## Create Database
+Save Models in Models folder to represent the database in the Client Application.
+
+## Alter Database
 To alter the database using Entity Framework:
 1. Change the models in the Models folder to represent what you want in the DB.
 2. Go to the Package Manager console. 
