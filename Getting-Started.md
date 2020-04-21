@@ -1,4 +1,7 @@
 The first step for getting started on this project is to download this repository.
+
+We primarily used Visual Studio 2019, which allows for easy manipulation of the required packages. When installing Visual Studio (or modifying your installation if already installed), make sure "ASP.NET and web development" and "Data storage and processing" are checked under your installation. 
+
 After downloading the repository you will find many folders and sub-folders the most important of these folders is the client application folder. This contains the majority of the project. To get the client application to working the first thing you should do is download the the following required NuGet Packets. Note that the NuGet packets will most likely be updated and you might have to deal with compatibility issues. 
 
 * Identity.EntityFrameworkCore v1.2.7
@@ -10,6 +13,6 @@ After downloading the repository you will find many folders and sub-folders the 
 * Microsoft.EntityFrameworkCore.Tools v3.1.3
 * Microsoft.VisualStudio.Web.CodeGeneration.Design v3.1.2
   
-After downloading the page you will need to recreate the database. We have included the sql statements needed to recreate the database in the ACES 2.0 database folder. You will also need to change location of the server in the  appsettings.json file.
+After downloading the page you will need to recreate the database. We have included the sql statements needed to recreate the database in the ACES 2.0 database folder. You will also need to change server information in the appsettings.json file.
 
 For all the other files and folders they will not require anything else to run. For a more in depth look at each folder and file please read our README.
