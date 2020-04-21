@@ -15,7 +15,7 @@
 * Requires:
   * FERPA Certified Server
 # User Interface
-* Apologies for certain pages with poor design.
+Apologies for certain pages with poor design.
 ## Overview Page
 Visualize and summarize the many data collected by the client application. Due to time constraints, it was removed. Not a priority. 
 To re-enable the page, remove the line option.Conventions.AddPageRoute("/Sections/Sections", ""); from the Starup.cs file.
