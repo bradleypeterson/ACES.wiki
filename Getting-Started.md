@@ -10,3 +10,5 @@ After downloading the repository to get the client application up and working yo
 * Microsoft.VisualStudio.Web.CodeGeneration.Design v3.1.2
 
 After installing the required NuGet packets you next step will be recreate the database. Sadly the server we are using currently will be wiped at the end of the semester. Please refer to the database page on this wiki on how to set up the database. 
+
+![Database Diagram](https://i.imgur.com/7bF2tMq.png)
