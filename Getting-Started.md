@@ -1,0 +1,15 @@
+The first step for getting started on this project is to download this repository.
+After downloading the repository you will find many folders and sub-folders the most important of these folders is the client application folder. This contains the majority of the project. To get the client application to working the first thing you should do is download the the following required NuGet Packets. Note that the NuGet packets will most likely be updated and you might have to deal with compatibility issues. 
+
+* Identity.EntityFrameworkCore v1.2.7
+* Microsoft.AspNetCore.Identity.UI v3.1.3
+* Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation v3.1.3
+* Microsoft.CodeAnalysis.Analyzers v3.0.0
+* Microsoft.Data.SqlClient v1.1.1
+* Microsoft.EntityFrameworkCore.SqlServer v3.1.3
+* Microsoft.EntityFrameworkCore.Tools v3.1.3
+* Microsoft.VisualStudio.Web.CodeGeneration.Design v3.1.2
+  
+After downloading the page you will need to recreate the database. Sadly where we saved the database will be wiped at the end of our semester. To recreate the database please look at the database page for a more in depth look at our database.
+
+For all the other files and folders they will not require anything else to run. For a more in depth look at each folder and file please read our README.
