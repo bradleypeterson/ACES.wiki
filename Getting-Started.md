@@ -13,6 +13,9 @@ After downloading the repository you will find many folders and sub-folders the 
 * Microsoft.EntityFrameworkCore.Tools v3.1.3
 * Microsoft.VisualStudio.Web.CodeGeneration.Design v3.1.2
   
-After downloading the page you will need to recreate the database. Go to the database section for all the details. We have included the SQL statements needed to recreate the data in the ACES 2.0 database folder. The file with all data statements is dbo.ACESDATA.data.sql. You will also need to change server information in the appsettings.json file in the Client App.
+After downloading the page you will need to recreate the database. Go to the database section for all the details. To setup the database:
+1. Update the appsettings.json file in the Client App to point to your server.
+2. Entity Framework will generate the database for you.
+3. We have included the SQL statements needed to recreate the fake data in the ACES 2.0 database folder. The file with all data statements is dbo.ACESDATA.data.sql.
 
 For all the other files and folders they will not require anything else to run. For a more in depth look at each folder and file please read our README.
