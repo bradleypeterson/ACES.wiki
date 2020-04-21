@@ -13,6 +13,6 @@ After downloading the repository you will find many folders and sub-folders the 
 * Microsoft.EntityFrameworkCore.Tools v3.1.3
 * Microsoft.VisualStudio.Web.CodeGeneration.Design v3.1.2
   
-After downloading the page you will need to recreate the database. We have included the sql statements needed to recreate the database in the ACES 2.0 database folder. You will also need to change server information in the appsettings.json file.
+After downloading the page you will need to recreate the database. We have included the SQL statements needed to recreate the data in the ACES 2.0 database folder. The file is dbo.ACESDATA.data.sql. You will also need to change server information in the appsettings.json file.
 
 For all the other files and folders they will not require anything else to run. For a more in depth look at each folder and file please read our README.
