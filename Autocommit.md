@@ -1,4 +1,3 @@
-# Autocommit
 What we did was create a function that will auto commit, check for updates, and will prevent the user from running the program until they pull. This is found in the StundentUnitTester.cpp and the TeacherUnitTester.cpp file. The difference between these files is that one has comments and the other does not. This is built in c++ and basically pipes the command line git which is then parsed out. 
 
 This does not run any master unit tests nor does it perform any anti-cheat software.  For the master unit tests we researched Github Actions/Classroom are recommended as a way to implement master unit tests should you be able to overcome the problems outlined in the github API section. As for anti-cheat software such as moss and other such programs we did not research or attempt to implement them due to them being beyond the scope of what we could achieve in this semester.   
