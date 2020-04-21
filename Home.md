@@ -66,7 +66,8 @@ repo and checks to see if the project is out of date and it if is it will not al
 ## Github Actions
 *Status: Planned*
 
-This repo contains a basic example of how to do a simple github action that when ran prints out hello world on github's linux server. The main files that should be looked at, are the github action's main.cpp, CMakelits.txt, and finally the ccpp.ymal file found in github actions' github workflows file.
+Git Actions purpose is to allow the student when they push to git it will auto test there project against the teacher copy of the unit test and will do so in multiple type of servers IE linux, mac, windows.
+This repo contains a basic example of how to do a simple github action that when run prints out hello world on github's linux server. The main files that should be looked at, are the github action's main.cpp, CMakelits.txt, and finally the ccpp.ymal file found in github actions' github workflows file.
 
 ## A.C.E.S. Anti-Cheat
 Directory: [A.C.E.S. 2.0/Anti-Cheat](https://github.com/tjh1541/A.C.E.S./tree/master/A.C.E.S.%202.0/ACES%20Anti-Cheat)
