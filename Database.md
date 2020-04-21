@@ -15,3 +15,6 @@ To alter the database using Entity Framework:
 
 ## View Database in Visual Studio
 You can view the Titan SQL server by using the SQL Server Object Explorer window in Visual Studio. You’ll have to log in with the same information used to connect, but then you can view your database live along with all the data by right clicking on each table.
+
+## Database Diagram
+![Database Diagram](https://i.imgur.com/7bF2tMq.png)
