@@ -18,3 +18,26 @@ This gets us into our instance of SQL Server so we can write SQL. [7e5] can be r
 `insert into Course values(1, 'Data Structures and Algorithms'); go`  
 The above simply adds a database, table, and row.
 
+***
+
+
+### Tips and Tricks:
+* To exit from SQL Server bash, `Ctrl + C`
+* How to see volumes associated with a container: `docker inspect -f "{{ .Mounts }}" <container_id>`
+* Select all tables in the currently “use” database: `select TABLE_NAME from INFORMATION_SCHEMA.TABLES`
+
+
+***
+
+
+### References:
+* Full tutorial: https://blog.sqlauthority.com/2019/04/20/sql-server-docker-volume-and-persistent-storage/
+* How to add a volume to an existing container: https://stackoverflow.com/questions/28302178/how-can-i-add-a-volume-to-an-existing-docker-container
+* About Volumes: https://docs.docker.com/storage/volumes/
+* About working with SQL Sever CLI: https://www.sqlshack.com/working-sql-server-command-line-sqlcmd/
+* Official MS SQL Server Images: https://hub.docker.com/_/microsoft-mssql-server
+
+
+### Additional Study:
+* How to share data volumes between containers: https://phoenixnap.com/kb/how-to-share-data-between-docker-containers
+* Tutorial using docker compose: https://www.youtube.com/watch?v=RAE-VcZ3u2A&list=WL&index=12&t=184s
