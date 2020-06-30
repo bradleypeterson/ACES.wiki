@@ -1,4 +1,4 @@
-Step 0: Create a Directory to Hold the Backup File
+### Step 0: Create a Directory to Hold the Backup File
 `docker exec -it <container_name> mkdir /var/opt/mssql/backup`
 
 
