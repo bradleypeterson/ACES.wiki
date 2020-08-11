@@ -1,6 +1,3 @@
-# Google IT!
-# Visual Studio NuGet packages
-In Visual Studio, go to Tools → NuGet Package Manager → Manage NuGet Packages for Solution.
 # Entity Framework
 https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-3.1&tabs=visual-studio
 Github API & Classroom
