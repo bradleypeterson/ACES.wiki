@@ -1,9 +1,9 @@
-# ![ACES Logo](https://i.imgur.com/cvzbuXw.png) A.C.E.S. 2.0
+# ![ACES Logo](https://i.imgur.com/cvzbuXw.png) ACES 2.0
 Anti-Cheat Enforcement Software is a software engineering project of Professor Brad Peterson at Weber State University. The project is composed of three major components.
  1. View the status of each student in a course through a web client.
  2. Run various anti-cheat software to ensure that a student is properly doing their work.
  3. Automatically grade assignments operating system agnostically and compiler agnostically.
-## A.C.E.S. Dashboard
+## ACES Dashboard
 Directory: [A.C.E.S. 2.0/](https://github.com/tjh1541/A.C.E.S./tree/master/A.C.E.S.%202.0/)
 ### User Interface
 *Status: Started*
