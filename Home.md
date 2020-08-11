@@ -57,19 +57,21 @@ Display list of all submissions of a student’s particular assignment. Able to 
 ### Backend
 *Status: Planned*
 
-## A.C.E.S. Autocommit
+## ACES Autocommit
 *Status: Completed*
 
 The auto commit functionallity auto commits the local repo every time the project is run. On every fifth it updates the 
 repo and checks to see if the project is out of date and it if is it will not allow the user to run the unit tests.
 
 ## Github Actions
-*Status: Planned*
+*Status: In Progress*
 
 Git Actions purpose is to allow the student when they push to git it will auto test there project against the teacher copy of the unit test and will do so in multiple type of servers IE linux, mac, windows.
 This repo contains a basic example of how to do a simple github action that when run prints out hello world on github's linux server. The main files that should be looked at, are the github action's main.cpp, CMakelits.txt, and finally the ccpp.ymal file found in github actions' github workflows file.
 
-## A.C.E.S. Anti-Cheat
+A git hook has been made to count how many lines changed as well as the commit link. This could be utilized to also count how many watermarks and which watermarks are there. This needs to be attached to the database.
+
+## ACES Anti-Cheat
 Directory: [A.C.E.S. 2.0/Anti-Cheat](https://github.com/tjh1541/A.C.E.S./tree/master/A.C.E.S.%202.0/ACES%20Anti-Cheat)
 ### Watermarking
 *Status: Started*
@@ -84,7 +86,7 @@ Creates a unique watermarked version of an assignment for each individual studen
 Keeps track of the progress of a student on their assignment to determin if they are properly testing their codes, and is incrementally finishing their assignment. An abrupt completion of an assignment can be seen suspicious.
 View [A.C.E.S. Autocommit](https://github.com/tjh1541/A.C.E.S./blob/master/README.md#aces-autocommit) for more info.
 
-## A.C.E.S. Autotester
+## ACES Autotester
 *Status: Planned*
 
 The Autotester uses Github Actions to automatically test, grade, and check for possible cheating for student's assignments which is pushed to the Github Classroom repository.
