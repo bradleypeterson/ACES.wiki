@@ -1,4 +1,3 @@
-# MVC In ACES
 #### MVC Overview:
 ACES is built in .Net Core MVC 5. MVC stands for *models*, *views*, and *controllers*. The *models* describe the database entities. The *view models* extend those models so they can be displayed with any info relative to the view. The *views* hold the HTML that the users see and the razor syntax that helps to generate that HTML.
 **Tips:**
